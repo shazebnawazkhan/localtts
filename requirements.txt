@@ -1,0 +1,15 @@
+# Chatterbox Multilingual v3 -> ONNX Runtime (CUDA/TensorRT/CPU) real-time TTS
+# Pure ONNX Runtime pipeline -- no PyTorch required.
+onnxruntime-gpu==1.22.1   # ships CUDA 12.x + TensorRT execution providers
+huggingface_hub>=0.34.0
+transformers==4.46.3
+numpy>=2.2,<2.5
+tqdm>=4.67
+librosa>=0.11
+soundfile>=0.13
+# ONNX graph visualization (export_graphs.py)
+onnx>=1.16
+pydot>=2.0
+# Optional extras (not needed for EN/HI benchmark):
+#   resemble-perth==1.0.1   # neural watermarking
+#   pkuseg==0.0.25 pykakasi==2.3.0   # Chinese / Japanese text normalization

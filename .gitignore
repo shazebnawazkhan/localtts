@@ -1,0 +1,55 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Byte-compiled / optimized / cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+
+# Environments / secrets
+.env
+
+# IDE / editor
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# --- TTS artifacts (directories) ---
+# NOTE: .gitignore does NOT support inline comments, so keep patterns on their own lines.
+# Downloaded ONNX weights (~1.5 GB)
+models/
+# Generated audio
+out/
+# TensorRT engine cache
+trt_cache/
+# Generated ONNX graph HTML
+graphs/
+# HF cache, if pointed here
+.cache/
+
+# --- Heavy model / data files (safety net, anywhere in the tree) ---
+*.onnx
+*.onnx_data
+*.onnx.data
+*.pb
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.gguf
+*.ckpt
+*.wav
+*.flac
+*.mp3
+*.ogg
+
+# --- Run outputs ---
+*.log
+benchmark_results.json
